@@ -1,0 +1,415 @@
+body {
+    background-color: #f8f9fa;
+}
+
+.navbar-brand {
+    font-weight: bold;
+}
+
+h1 {
+    font-size: 32px;
+}
+
+.card {
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.04);
+}
+
+.card img {
+    border-top-left-radius: 12px;
+    border-top-right-radius: 12px;
+}
+
+
+/* =========================
+   PDP – Layout & Grid
+========================= */
+
+.pdp {
+    padding: 20px 0;
+}
+
+/* Breadcrumb */
+.pdp-breadcrumb {
+    font-size: 14px;
+    margin-bottom: 20px;
+    color: #666;
+}
+
+.pdp-breadcrumb a {
+    color: #007bff;
+    text-decoration: none;
+}
+
+/* Main grid */
+.pdp-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    align-items: flex-start;
+}
+
+/* Gallery */
+.pdp-gallery {
+    display: flex;
+    flex-direction: column;
+}
+
+.pdp-main-image {
+    width: 100%;
+    border: 1px solid #eee;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+.pdp-main-image img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Thumbnails */
+.pdp-thumbnails {
+    display: flex;
+    gap: 10px;
+}
+
+.pdp-thumbnails img {
+    width: 70px;
+    height: 70px;
+    object-fit: cover;
+    border: 1px solid #ddd;
+    cursor: pointer;
+}
+
+/* Right info */
+.pdp-info {
+    display: flex;
+    flex-direction: column;
+}
+
+.pdp-title {
+    font-size: 26px;
+    margin-bottom: 10px;
+}
+
+.pdp-rating {
+    font-size: 14px;
+    margin-bottom: 10px;
+    color: #f5a623;
+}
+
+.pdp-price {
+    font-size: 22px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.pdp-stock {
+    color: green;
+    margin-bottom: 15px;
+}
+
+/* Variants */
+.variant-options {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.variant {
+    padding: 6px 12px;
+    border: 1px solid #ccc;
+    background: #fff;
+    cursor: pointer;
+}
+
+.variant.active {
+    border-color: #000;
+}
+
+/* Quantity */
+.pdp-quantity {
+    margin-bottom: 15px;
+}
+
+.pdp-quantity input {
+    width: 70px;
+    padding: 5px;
+}
+
+/* Buttons */
+.pdp-actions {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.btn-primary {
+    background: #000;
+    color: #fff;
+    padding: 12px 20px;
+    border: none;
+    cursor: pointer;
+}
+
+.btn-secondary {
+    background: #fff;
+    color: #000;
+    padding: 12px 20px;
+    border: 1px solid #000;
+    cursor: pointer;
+}
+
+/* Trust */
+.pdp-trust p {
+    font-size: 14px;
+    margin-bottom: 5px;
+}
+
+/* Description */
+.pdp-description {
+    margin-top: 50px;
+}
+
+
+/* =========================
+   PDP – Hover & Animations
+========================= */
+
+/* Smooth transition global */
+.pdp img,
+.pdp button,
+.variant {
+    transition: all 0.25s ease;
+}
+
+/* Main product image zoom */
+.pdp-main-image {
+    overflow: hidden;
+}
+
+.pdp-main-image img:hover {
+    transform: scale(1.08);
+}
+
+/* Thumbnail hover */
+.pdp-thumbnails img:hover {
+    border-color: #000;
+    transform: translateY(-2px);
+}
+
+/* Variant hover + active */
+.variant:hover {
+    border-color: #000;
+}
+
+.variant.active {
+    background: #000;
+    color: #fff;
+}
+
+/* Buttons hover */
+.btn-primary:hover {
+    background: #222;
+    transform: translateY(-2px);
+}
+
+.btn-secondary:hover {
+    background: #000;
+    color: #fff;
+    transform: translateY(-2px);
+}
+
+/* Button click feel */
+.btn-primary:active,
+.btn-secondary:active {
+    transform: scale(0.97);
+}
+
+/* Trust icons subtle effect (future ready) */
+.pdp-trust p {
+    transition: color 0.2s ease;
+}
+
+.pdp-trust p:hover {
+    color: #000;
+}
+
+/* Rating subtle hover */
+.pdp-rating:hover {
+    opacity: 0.85;
+}
+
+/* Quantity input focus */
+.pdp-quantity input:focus {
+    outline: none;
+    border: 1px solid #000;
+}
+
+/* Active thumbnail highlight */
+.pdp-thumbnails img.active {
+    border-color: #000;
+    opacity: 1;
+}
+
+/* =========================
+   PDP – Tabs
+========================= */
+
+.pdp-tabs {
+    margin-top: 50px;
+}
+
+.tab-buttons {
+    display: flex;
+    gap: 30px;
+    border-bottom: 1px solid #ddd;
+    margin-bottom: 20px;
+}
+
+.tab-btn {
+    background: none;
+    border: none;
+    padding: 10px 0;
+    font-size: 16px;
+    cursor: pointer;
+    color: #777;
+    position: relative;
+}
+
+.tab-btn.active {
+    color: #000;
+    font-weight: 600;
+}
+
+.tab-btn.active::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -1px;
+    width: 100%;
+    height: 2px;
+    background: #000;
+}
+
+.tab-panel {
+    display: none;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+.tab-panel.active {
+    display: block;
+}
+
+
+/* =========================
+   Mobile Responsive
+========================= */
+@media (max-width: 768px) {
+    .pdp-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .pdp-actions {
+        flex-direction: column;
+    }
+
+    .btn-primary,
+    .btn-secondary {
+        width: 100%;
+    }
+}
+
+/* =========================
+   PDP – Final Polish
+========================= */
+
+/* Titles & text balance */
+.pdp-title {
+    line-height: 1.3;
+}
+
+.pdp-price {
+    letter-spacing: 0.3px;
+}
+
+/* Better spacing between sections */
+.pdp-info > * {
+    margin-bottom: 14px;
+}
+
+/* Buttons visual consistency */
+.btn-primary,
+.btn-secondary {
+    border-radius: 6px;
+    font-weight: 500;
+}
+
+/* Description readability */
+.tab-panel p {
+    max-width: 800px;
+    color: #444;
+}
+
+/* Trust section polish */
+.pdp-trust p {
+    line-height: 1.4;
+}
+
+/* Prevent image blur on zoom */
+.pdp-main-image img {
+    will-change: transform;
+}
+
+
+
+
+/* =========================
+   PDP – Sticky Mobile CTA
+========================= */
+
+.mobile-sticky-cta {
+    display: none;
+}
+
+@media (max-width: 768px) {
+
+    .mobile-sticky-cta {
+        display: block;
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        width: 100%;
+        background: #fff;
+        border-top: 1px solid #ddd;
+        padding: 10px 15px;
+        z-index: 999;
+    }
+
+    .mobile-sticky-cta .cta-content {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+
+    .mobile-sticky-cta .price {
+        font-size: 18px;
+        font-weight: bold;
+    }
+
+    .mobile-sticky-cta .btn-primary {
+        padding: 10px 18px;
+        font-size: 15px;
+    }
+
+    /* Extra space so content doesn't hide behind CTA */
+    body {
+        padding-bottom: 70px;
+    }
+}
+
+
+
+
